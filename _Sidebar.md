@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/ccsa-ufrn/seminario/wiki)
 * Como instalar e configurar
   * Configurando o ambiente
   * Instalando a plataforma
