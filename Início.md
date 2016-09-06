@@ -1,1 +1,1 @@
-![Logomarca CCSA](https://ccsa.ufrn.br/portal/wp-content/uploads/2014/08/LOGO-TOP.fw_.png)
+S
