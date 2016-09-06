@@ -1,3 +1,1 @@
-## Como instalar
-
-### Como
+[blank]
