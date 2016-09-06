@@ -24,4 +24,4 @@
       * Coordenador
       * Avaliador
       * Discente
-      * Doscente
+      * Docente
