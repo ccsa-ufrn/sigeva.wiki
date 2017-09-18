@@ -1,7 +1,7 @@
-## O que é o Seminário CCSA?
+## O que é o SIGEVA
 ![](http://i.imgur.com/kKJav2I.png)
 
-Seminário CCSA é uma plataforma para eventos acadêmicos de código aberto inicialmente desenvolvida para os Seminários de Pesquisa do Centro de Ciências Sociais Aplicadas da UFRN, evento que ocorre anualmente e em 2016 está em sua 21º edição.
+Sigeva é uma plataforma para eventos acadêmicos de código aberto inicialmente desenvolvida para os Seminários de Pesquisa do Centro de Ciências Sociais Aplicadas da UFRN, evento que ocorre anualmente e em 2016 esteve em sua 21º edição.
 
 A plataforma desenvolvida tem como principal característica a modularidade de recursos, isto a torna aplicável em diferentes tipos de eventos acadêmicos (ou não) que possam contar com recursos desenvolvidos. Esta **wiki** pretende mostrar, detalhadamente, o funcionamento da plataforma para que você possa utilizá-la com propriedade.
 
@@ -14,5 +14,6 @@ Tendo em vista a modularidade da plataforma, em **Caso: Seminário CCSA** será 
 A plataforma Seminário CCSA está sendo desenvolvida e mantida por:
 * [Maradona Morais](https://github.com/mrmorais)
 * [Victor Schinaider](https://github.com/victorschinaider)
+* [Thayrone Dayvid](https://github.com/thaydds)
 
 Informações, suporte e afins: contatar assessoriatecnica@ccsa.ufrn.br
